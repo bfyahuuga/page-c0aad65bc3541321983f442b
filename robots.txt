@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.n7uq6i.cn/sitemap.xml
